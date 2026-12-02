@@ -9,7 +9,7 @@ Sientete libre de ayudarme :3
 7. Hacer una sección para mis personajes
 8. Hacer un “404” ➖
 9. Hacer animación de click
-10. Rehacer ese código terrible de “más de mi”
+10. Rehacer código
 11. Hacer un “no tienes permiso de entrar en esta página”
 12. Hacer una versión para móviles? (Dudoso)
 
