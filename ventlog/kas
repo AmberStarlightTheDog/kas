@@ -31,10 +31,11 @@
       <button style="background-image: url(vent/buttonbg.png); border-left: solid red 5px;  border-right: solid red 5px; border-top: none; border-bottom: none; width: 200px; height: 128px; color: red; font-size: 35px; font-family: 'Times New Roman'; margin-left: -395px;" title="ESTOS BOTONES SON DECORATIVOS NADA MÁS NO LLEVAN A NINGÚN LADO XD">Sign Up</button>
      </div>
      <div style="overflow: auto; background-color: black; border: solid red 5px; width: 430px; height: 600px; margin-top: 60px; margin-left: 30px;">
-      <img src="vent/pfp.jpg" alt="pfp" style="width: 350px; height: 350px; margin-left: 35px; border: solid red 5px; margin-top: 10px;">
+      <img src="pfp.jpg" alt="pfp" style="width: 350px; height: 350px; margin-left: 35px; border: solid red 5px; margin-top: 10px;">
       <h1 style="color: red; font-size: 50px; margin-left: 35px;">---XXX--------------</h1>
       <p style="color: red; font-size: 35px; margin-left: 35px; text-align: justify; padding-right: 35px;">"XXX"</p>
       <p style="color: red; font-size: 35px; margin-left: 35px; padding-right: 35px;">Modo actual: XXX</p>
+      <img src="image.type" alt="stamps" style="width: 80%; margin-left: 35px; border: solid red 5px; margin-top: 10px;">
       <h1 style="color: red; font-size: 50px; margin-left: 35px;">---Links------------</h1>
       <a href="http://www.example.com/" style="color: darkred"><li style="font-size: 35px; margin-left: 65px;">XXX</li></a>
       <br> 
