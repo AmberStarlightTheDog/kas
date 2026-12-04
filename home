@@ -38,7 +38,7 @@
                     width: 25%;
                 }
                 </style>
-     <h1 style="font-family: Impact; color: red; text-align: center; font-size: 60px; text-shadow: 0px 0px 10px rgb(255, 43, 43), 0px 0px 20px rgb(255, 43, 43), 0px 0px 40px rgb(255, 43, 43), 0px 0px 88px rgb(255, 43, 43);">Esto es un wip! (y en pausa)</h1>
+     <h1 style="font-family: Impact; color: red; text-align: center; font-size: 60px; text-shadow: 0px 0px 10px rgb(255, 43, 43), 0px 0px 20px rgb(255, 43, 43), 0px 0px 40px rgb(255, 43, 43), 0px 0px 88px rgb(255, 43, 43);">Esto es un wip!</h1>
      <h1 style="font-family: Impact; color: #290000; text-align: center; font-size: 60px; -webkit-text-stroke: 1px white;">kas the goat</h1>
      <p style="font-family: Oswald; color: black; text-align: center; font-size: 24px; -webkit-text-stroke: 1px white;;"><b>Hola! Soy kas, goat, kas the goat o Kitsune² y DJ Spyroof #1 fan, y has encontrado mi página! Aquí encontrarás información mía como mi arte y gustos, me encanta hablar de mis gustos ^w^</b></p>
      <link rel="stylesheet" href="style.css">
