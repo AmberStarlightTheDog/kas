@@ -8,6 +8,7 @@ Sientete libre de ayudarme :3
 6. Hacer animación de click
 7. Hacer un “no tienes permiso de entrar en esta página”
 8. Hacer una versión para móviles? (Dudoso)
+9. Rehacer ese código terrible de “más de mi” ➖
 
 ➖ = empezado
 Si algo fue removido significa que fue terminado o cancelado ^w^
