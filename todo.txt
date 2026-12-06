@@ -1,14 +1,12 @@
 Sientete libre de ayudarme :3
 
 1. Hacer la versión en inglés
-2. Cambiar fondos ➖
-3. Quitar esos placeholders
-4. Hacer las categorías que tenía antes en mi carrd ➖
-5. Hacer una sección para mis personajes
-6. Hacer animación de click
-7. Hacer un “no tienes permiso de entrar en esta página”
-8. Hacer una versión para móviles? (Dudoso)
-9. Rehacer ese código terrible de “más de mi” ➖
+2. Quitar esos placeholders
+3. Hacer las categorías que tenía antes en mi carrd ➖
+4. Hacer una sección para mis personajes
+5. Hacer animación de click
+6. Hacer un “no tienes permiso de entrar en esta página”
+7. Hacer una versión para móviles? (Dudoso)
 
 ➖ = empezado
 Si algo fue removido significa que fue terminado o cancelado ^w^
