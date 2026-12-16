@@ -6,6 +6,7 @@ Sientete libre de ayudarme :3
 4. Hacer animación de click
 5. Hacer un “no tienes permiso de entrar en esta página”
 6. Agradecer cuando la gente envíe algo en los formularios
+7. Hacer un lugar de noticias
 
 ➖ = empezado
 Si algo fue removido significa que fue terminado o cancelado ^w^
