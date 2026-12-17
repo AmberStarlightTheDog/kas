@@ -31,9 +31,9 @@
       <div class="noticias">
        <button class="x" style="position: fixed; background-color: #165B19; border: solid 10px #0CA616; color: black; font-family: Oswald; font-size: 25px; width: 50px; margin-left: -80px; margin-top: 25px;" title="Click para cerrar">X</button>
        <div style="position: fixed; background-color: #165B19; border: solid 10px #0CA616; width: 1260px; margin-left: -80px; margin-top: 75px; height: 190px;">
-        <h1 style="font-family: Impact; text-align: center; font-size: 30px; -webkit-text-stroke: 1px white;">Pop-up de noticias ha llegado!</h1>
+        <h1 style="font-family: Impact; text-align: center; font-size: 30px; -webkit-text-stroke: 1px white;">XXX</h1>
         <img style="width: 70%;" src="imghouse/divisor.png" class = "centerImage">
-        <p style="font-family: Oswald; text-align: center; font-size: 20px; -webkit-text-stroke: 1px white;"><b>Si... nada más... esto es principalmente una prueba... aquí estaré publicando cosas importantes, como actualizaciones ns ●<● <br>Este pop-up desaparecerá en 5 días permanentemente, aunque puedes ocultarlo con la equis que está en la esquina :3 </b></p>
+        <p style="font-family: Oswald; text-align: center; font-size: 20px; -webkit-text-stroke: 1px white;"><b>XXX</b></p>
      </div>
      <script>
        const popup = document.querySelector('.noticias');
