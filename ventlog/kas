@@ -45,7 +45,7 @@
          <h1 style="color: red; margin-left: 35px; font-size: 50px;">Reciente de XXX:</h1>
         </div>
         <div style="background-color: transparent; border-top: solid red 5px; border-bottom: solid red 5px; border-left: none; border-right: none; margin-top: -4px;">
-         <h1 style="color: red; margin-left: 35px; font-size: 50px;">---"XXX" (##/##/## ##:##XX)------</h1>
+         <h1 style="color: red; margin-left: 35px; font-size: 50px;">---"XXX" (##/##/## ##:##XX) (# min de lectura)------</h1>
          <p style="color: red; margin-left: 35px; font-size: 35px;">XXX</p>
         </div>
         <p style="color: darkred; font-size: 20px; text-align: center;">Has llegado al final… pero no al de tu vida</p>
