@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html>
-<body>
+ <body>
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
  <title>kas / más de mi</title>
@@ -8,7 +8,7 @@
    <style>
       body {
          background-image: url(imgplus/bg.png);
-         height: 1883vh;
+         height: 380vh;
          background-size: cover;
          background-position: center;
          background-attachment: fixed;
@@ -42,7 +42,7 @@
       <p style="font-family: Oswald; color: black; text-align: justify; font-size: 24px; -webkit-text-stroke: 1px white;"><b>• Quiero ser un cuidador de zoológico, programador de videojuegos, hacer una película y músico 0_o <br> • Mi comida favorita es Maní Pro, que es maní cubierto en chocolate, y mi bebida favorita es Mug Beer <br> • Mis animales favoritos son lobos, cabras, zorros y ratas <br> • Mis artistas favoritos son <a href="https://pr0purrs.straw.page/">Geno</a>, <a href="https://kittydog.carrd.co/">kittydog</a>, <a href="https://www.instagram.com/aijkoo?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==">aijkoo</a>, <a href="https://cricketonion.carrd.co/">Baked Potonion</a>, <a href="https://kippytoons.straw.page/">kippytoons</a>, <a href="https://tem.straw.page/">Temmychu</a>, <a href="https://www.youtube.com/@amwaycanter">Am Raye</a>, <a href="https://snowyouppy.straw.page/">Psychedelic Puppy</a>, <a href="https://www.furaffinity.net/user/cerberus/">Tirrel</a>, <a href="https://mccblss.carrd.co/">MoccaBliss</a>, <a href="https://web.archive.org/web/20230510161616/https://meepmop.carrd.co/">meep/mop</a> muchísimos otros más :P (si hay alguien problematico aquí NO APOYO)<br> • No quiero ser famoso <br> • Me volví furro por Animal Jam :> lo he sido por 7 años (2019) <br> • COMPLETE MUNGYODANCE 1 EN 1 DÍA (técnicamente 2 porque complete los INSANES en otro día pero weno) <br> • Mis colores favoritos son el verde y azul <br> • Estoy aprendiendo portugués <br> • OTROS FANES DE LAPFOX TRAX Y/O DJ SPYROOF PORFA INTERACTÚEN :((((( QUIERO SER TU AMIGO!!! <br> • Soy un <a href="https://dictionary.cambridge.org/dictionary/english/raver">raver</a>! :D Aunque no visto así pero realmente quiero 3’: (no tomo drogas ;P)<br> • Yo NUNCA hablo primero :'( así que si eres un amigo/mutual no tengas miedo en envíarme un mensaje primero :3 realmente quiero hablar contigo pero soy muy tímido ÓwÒ</b></p>
    </div>
    <img src="imgplus/rave.png" alt="happy hardcore" style="width: 480px; margin-left: auto; display: flex; margin-right: 100px; margin-top: -700px;" title="ESTE W NO ES NI VERITI NI GLAGGLELSND SI ALGUIEN DICE ESO UNA VEZ MÁS VOY A EXPLOTAR AAAAAGGGHHH (por razones legales esto no es enserio)">
-   <div style="border: solid 7px #52b1ff; border-radius: 1rem; width: 650px; height: auto; margin-left: auto; margin-right: auto; margin-top: 235px; background-image: url(imgplus/sticks.png); padding: 20px; background-attachment: fixed; background-size: 150vh;">
+   <div style="border: solid 7px #52b1ff; border-radius: 1rem; width: 615px; height: auto; margin-left: auto; margin-right: auto; margin-top: 235px; background-image: url(imgplus/sticks.png); padding: 20px; background-attachment: fixed; background-size: 150vh; overflow: auto; height: 580px;">
       <script>
          document.addEventListener('play', function(e){
           var audios = document.getElementsByTagName('audio');
@@ -724,7 +724,7 @@
      <h1 style="font-family: Impact; color: black; font-size: 35px; -webkit-text-stroke: 1px white; text-align: center;">Otros artistas</h1>
      <img src="musik/Other artists/covers/hardcore madness.jpeg" alt="cover" width="150px">
       <h1 style="font-family: Impact; color: #42a9d8; font-size: 25px; -webkit-text-stroke: 1px white; margin-left: 165px; margin-top: -158px;">Believe (Remix)</h1> 
-      <p style="font-family: Impact; color: #42a9d8; font-size: 25px; -webkit-text-stroke: 1px white; margin-left: 165px; margin-top: -15px;">Cher Remixeado por Karatin</p> 
+      <p style="font-family: Impact; color: #42a9d8; font-size: 25px; -webkit-text-stroke: 1px white; margin-left: 165px; margin-top: -15px;">Cher Remixeado por Karantin</p> 
       <div style="margin-left: 165px;">
       <audio id=musik controls>
         <source src="musik/Other artists/Believe (Karatin Remix) - Cher.mp3">
@@ -733,6 +733,18 @@
       <details>
         <summary><p style="font-family: Impact; color: #42a9d8; font-size: 25px; -webkit-text-stroke: 1px white; margin-left: 165px; margin-top: -15px;" class="begonemarker" title="Click para ver/ocultar">Letra</p> </summary>
         <p style="font-family: Oswald; color: #42a9d8; margin-left: 165px; font-size: 25px; -webkit-text-stroke: 1px white;"><b>Go!<br>Go!<br>All through<br>(After love, after love)...<br>Go!<br>(After love, after love)...<br>Go!<br>(After love, after love)...<br>Go DJ, Go DJ<br>(After love, after love)...<br>Go DJ, Go DJ...<br>(After love, after love)...<br>IV'E GOT THE POWER!!!<br>No matter how hard I try<br>You keep pushing me aside<br>And I can't break through<br>There's no talking to you<br>It's so sad that you're leaving<br>It takes time to believe it<br>But after all is said and done<br>You're gonna be the lonely one, oh<br>Do you believe in life after love?<br>I can feel something inside me say<br>"I really don't think you're strong enough, no"<br>Do you believe in life after love?<br>I can feel something inside me say<br>"I really don't think you're strong enough, no"<br>Let's go<br>All through<br>Go DJ, go DJ...<br>IV'E GOT THE POWER!!!<br>What am I supposed to do<br>Sit around and wait for you?<br>Well, I can't do that<br>And there's no turning back<br>I need time to move on<br>I need love to feel strong<br>'Cause I've had time to think it through<br>And maybe I'm too good for you, oh<br>Do you believe in life after love?<br>I can feel something inside me say<br>"I really don't think you're strong enough, no"<br>Do you believe in life after love?<br>I can feel something inside me say<br>"I really don't think you're strong enough, no"<br>Let's go<br>Do you believe in life after love?<br>I can feel something inside me say<br>"I really don't think you're strong enough, no"<br>Do you believe in life after love?<br>I can feel something inside me say<br>"I really don't think you're strong enough, no"<br>All through<br></b></p>
+     </details>
+     <img src="musik/Other artists/covers/hhc2.jpg" alt="cover" width="150px">
+      <h1 style="font-family: Impact; color: #42a9d8; font-size: 25px; -webkit-text-stroke: 1px white; margin-left: 165px; margin-top: -127px;">Come With Me (Radio Edit)</h1> 
+      <p style="font-family: Impact; color: #42a9d8; font-size: 25px; -webkit-text-stroke: 1px white; margin-left: 165px; margin-top: -15px;">DJ Waxweazle</p> 
+      <div style="margin-left: 165px;">
+      <audio id=musik controls>
+        <source src="musik/Other artists/Come With Me - Critical Mass.mp3">
+     </audio>
+     </div>
+      <details>
+        <summary><p style="font-family: Impact; color: #42a9d8; font-size: 25px; -webkit-text-stroke: 1px white; margin-left: 165px; margin-top: -15px;" class="begonemarker" title="Click para ver/ocultar">Letra</p> </summary>
+        <p style="font-family: Oswald; color: #42a9d8; margin-left: 165px; font-size: 25px; -webkit-text-stroke: 1px white;"><b>Dance, dance, dance... <br>I like this stance <br>Don't make me! <br> Don't make me! <br>Don't make me! <br>Don't make me wait another night <br>Don't make me! <br>D-Don't make me! <br>Don't make me wait another night <br>Don't make me! <br>D-Don't make me! <br>Don't make me wait another night <br>Dance, dance, dance... <br>I like this stance... <br></b></p>
      </details>
      <img src="musik/Other artists/covers/crying soul.webp" alt="cover" width="150px">
       <h1 style="font-family: Impact; color: #42a9d8; font-size: 25px; -webkit-text-stroke: 1px white; margin-left: 165px; margin-top: -158px;">Crying Soul (Remix)</h1> 
@@ -745,6 +757,18 @@
       <details>
         <summary><p style="font-family: Impact; color: #42a9d8; font-size: 25px; -webkit-text-stroke: 1px white; margin-left: 165px; margin-top: -15px;" class="begonemarker" title="Click para ver/ocultar">Letra</p> </summary>
         <p style="font-family: Oswald; color: #42a9d8; margin-left: 165px; font-size: 25px; -webkit-text-stroke: 1px white;"><b>Esta canción no tiene letra!</b></p>
+     </details>
+     <img src="musik/Other artists/covers/hhc.jpg" alt="cover" width="150px">
+      <h1 style="font-family: Impact; color: #42a9d8; font-size: 25px; -webkit-text-stroke: 1px white; margin-left: 165px; margin-top: -127px;">Dancing Together (7'' Original Mix)</h1> 
+      <p style="font-family: Impact; color: #42a9d8; font-size: 25px; -webkit-text-stroke: 1px white; margin-left: 165px; margin-top: -15px;">Critical Mass</p> 
+      <div style="margin-left: 165px;">
+      <audio id=musik controls>
+        <source src="musik/Other artists/Dancing Together - DJ Waxweazel.mp3">
+     </audio>
+     </div>
+      <details>
+        <summary><p style="font-family: Impact; color: #42a9d8; font-size: 25px; -webkit-text-stroke: 1px white; margin-left: 165px; margin-top: -15px;" class="begonemarker" title="Click para ver/ocultar">Letra</p> </summary>
+        <p style="font-family: Oswald; color: #42a9d8; margin-left: 165px; font-size: 25px; -webkit-text-stroke: 1px white;"><b>Hey, is this where the party's at?<br>Gimme a big beat!<br>Bring the noise!<br>People are amazing<br>Together together<br>People are amazing dancing together...<br>Hey, is this where the party's at?<br>Gimme a big beat!<br>People are amazing<br>Together together<br>People are amazing dancing together...</b></p>
      </details>
      <img src="musik/Other artists/covers/endless summer.png" alt="cover" width="150px">
       <h1 style="font-family: Impact; color: #42a9d8; font-size: 25px; -webkit-text-stroke: 1px white; margin-left: 165px; margin-top: -158px;">Endless Summer (Remix) (Nightcore)</h1> 
@@ -818,6 +842,18 @@
         <summary><p style="font-family: Impact; color: #42a9d8; font-size: 25px; -webkit-text-stroke: 1px white; margin-left: 165px; margin-top: -15px;" class="begonemarker" title="Click para ver/ocultar">Letra</p> </summary>
         <p style="font-family: Oswald; color: #42a9d8; margin-left: 165px; font-size: 25px; -webkit-text-stroke: 1px white;"><b>Press Play<br>Turn the knobs<br>Pump your fist<br>Pretend you're cool, you can't resist<br>Press Play<br>Turn the knobs<br>Pump your fist<br>Pretend you're cool, you can't resist<br>Press Play<br>Turn the knobs<br>Pump your fist<br>Pretend you're cool, you can't resist<br>Press Play<br>Turn the knobs<br>Pump your fist<br>Pretend you're cool, you can't resist<br>Where's the music‽<br>-My laptop died!<br>Ha-ha!<br>Press play, walk away!<br>I'm your laptop DJ<br>I don't know how to mix<br>So I just click on sync<br>Please don't cheer too loud for me<br>It will go to my head<br>And if the music stops<br>It means the battery's dead<br>Press play, walk away!<br>I'm your laptop DJ<br>I don't know how to mix<br>So I just click on sync<br>Please don't cheer too loud for me<br>It will go to my head<br>And if the music stops<br>It means the battery's dead<br>Press play, walk away!<br>I'm your laptop DJ<br>I don't know how to mix<br>So I just click on sync<br>Please don't cheer too loud for me<br>It will go to my head<br>And if the music stops<br>It means the battery's dead<br>Press Play<br>Turn the knobs<br>Pump your fist<br>Pretend you're cool, you can't resist<br>Press Play<br>Turn the knobs<br>Pump your fist<br>Pretend you're cool, you can't resist<br>Press Play<br>Turn the knobs<br>Pump your fist<br>Pretend you're cool- ?<br>WHERES THE MUSIC‽‽<br>Press play, walk away!<br>I'm your laptop DJ<br>I don't know how to mix<br>So I just click on sync<br>Please don't cheer too loud for me<br>It will go to my head<br>And if the music stops<br>It means the battery's dead<br>Press play, walk away!<br>I'm your laptop DJ<br>I don't know how to mix<br>So I just click on sync<br>Please don't cheer too loud for me<br>It will go to my head<br>And if the music stops<br>It means the battery's dead<br>Press Play<br>Turn the knobs<br>Pump your fist<br>Pretend you're cool, you can't resist<br>Press Play<br>Turn the knobs<br>Pump your fist<br>Pretend you're cool, you can't resist<br>Press play, walk away!<br>I'm your laptop DJ<br>I don't know how to mix<br>So I just click on sync<br>Please don't cheer too loud for me<br>It will go to my head<br>And if the music stops<br>It means the battery's dead<br>Press play, walk away!<br>I'm your laptop DJ<br>I don't know how to mix<br>So I just click on sync<br>Please don't cheer too loud for me<br>It will go to my head<br>And if the music stops<br>It means the battery's dead<br>Press play, walk away!<br>I'm your laptop DJ<br>I don't know how to mix<br>So I just click on sync<br>Please don't cheer too loud for me<br>It will go to my head<br>And if the music stops<br>It means the battery's dead<br>Press Play<br>Turn the knobs<br>Pump your fist<br>Pretend you're cool, you can't resist<br>Press Play<br>Turn the knobs<br>Pump your fist<br>Pretend you're cool, you can't resist<br>Press Play<br>Turn the knobs<br>Pump your fist<br>Pretend you're cool, you can't resist<br>Press Play<br>Turn the knobs<br>Pump your fist<br>Pretend you're cool, you can't resist<br>Press Play<br>Turn the knobs<br>Pump your fist<br>Pretend you're cool, you can't resist<br>Press Play<br>Turn the knobs<br>Pump your fist<br>Pretend you're cool, you can't resist<br>Press Play<br>Turn the knobs<br>Pump your fist<br>Pretend you're cool, you can't resist<br>Press Play<br>Turn the knobs<br>Pump your fist<br>Pretend you're cool- ?<br>WHERES THE MUSIC‽‽</b></p>
      </details>
+     <img src="musik/Other artists/covers/hhc.jpg" alt="cover" width="150px">
+      <h1 style="font-family: Impact; color: #42a9d8; font-size: 25px; -webkit-text-stroke: 1px white; margin-left: 165px; margin-top: -127px;">Rave Nation</h1> 
+      <p style="font-family: Impact; color: #42a9d8; font-size: 25px; -webkit-text-stroke: 1px white; margin-left: 165px; margin-top: -15px;">Undercover Anarchist ft. Juggernaut</p> 
+      <div style="margin-left: 165px;">
+      <audio id=musik controls>
+        <source src="musik/Other artists/Rave Nation - Undercover Anarchist ft. Juggernaut.mp3">
+     </audio>
+     </div>
+      <details>
+        <summary><p style="font-family: Impact; color: #42a9d8; font-size: 25px; -webkit-text-stroke: 1px white; margin-left: 165px; margin-top: -15px;" class="begonemarker" title="Click para ver/ocultar">Letra</p> </summary>
+        <p style="font-family: Oswald; color: #42a9d8; margin-left: 165px; font-size: 25px; -webkit-text-stroke: 1px white;"><b>Wake up your beast! <br>Strictly drum n' bass! <br><i>Boing...</i><br>I had a dream... <br>That one day... <br>There'll be a way... <br>We'll be one rave nation!</b></p>
+     </details>
      <img src="musik/Other artists/covers/sea of love.jpeg" alt="cover" width="150px">
       <h1 style="font-family: Impact; color: #42a9d8; font-size: 25px; -webkit-text-stroke: 1px white; margin-left: 165px; margin-top: -158px;">Sea Of Love (Remix)</h1> 
       <p style="font-family: Impact; color: #42a9d8; font-size: 25px; -webkit-text-stroke: 1px white; margin-left: 165px; margin-top: -15px;">Frisco Remixeado por Hixxy</p> 
@@ -868,7 +904,7 @@
      </details>
      <img src="musik/Other artists/covers/hardcore madness.jpeg" alt="cover" width="150px">
       <h1 style="font-family: Impact; color: #42a9d8; font-size: 25px; -webkit-text-stroke: 1px white; margin-left: 165px; margin-top: -158px;">Палево</h1> 
-      <p style="font-family: Impact; color: #42a9d8; font-size: 25px; -webkit-text-stroke: 1px white; margin-left: 165px; margin-top: -15px;">Radiotrance Remixeado por Karatin vs. Radiotrance</p> 
+      <p style="font-family: Impact; color: #42a9d8; font-size: 25px; -webkit-text-stroke: 1px white; margin-left: 165px; margin-top: -15px;">Radiotrance Remixeado por Karantin vs. Radiotrance</p> 
       <div style="margin-left: 165px;">
       <audio id=musik controls>
         <source src="musik/Other artists/Палево (Remix) - Karatin vs. Radiotrance.mp3">
