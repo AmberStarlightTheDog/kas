@@ -19,6 +19,18 @@
        color: transparent;
       }
    </style>
+   <style>
+      .secondplace {
+         color: gold;
+         text-shadow: 0px 0px 10px gold, 0px 0px 20px gold, 0px 0px 40px gold, 0px 0px 88px gold;
+      }
+   </style>
+   <style>
+      .firstplace {
+          color: #34EBC9; 
+          text-shadow: #34EBC9 0px 0px 20px, #34EBC9 0px 0px 40px, #34EBC9 0px 0px 88px;
+      }
+   </style>
    <link rel="preconnect" href="https://fonts.googleapis.com">
    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&amp;display=swap" rel="stylesheet">
@@ -212,7 +224,7 @@
         <p style="font-family: Oswald; color: #42a9d8; margin-left: 165px; font-size: 25px; -webkit-text-stroke: 1px white;"><b>Esta canción no tiene letra!</b></p>
      </details>
      <img src="musik/HALLEY LABS/covers/squaredance.webp" alt="cover" width="150px">
-      <h1 style="font-family: Impact; color: #42a9d8; font-size: 25px; -webkit-text-stroke: 1px white; margin-left: 165px; margin-top: -158px; color: gold; text-shadow: rgb(255, 217, 0) 0px 0px 20px, rgb(255, 217, 0) 0px 0px 40px, rgb(255, 217, 0) 0px 0px 88px;">Macro (Striker Remix)</h1> 
+      <h1 style="font-family: Impact; font-size: 25px; -webkit-text-stroke: 1px white; margin-left: 165px; margin-top: -158px;" class="secondplace">Macro (Striker Remix)</h1> 
       <p style="font-family: Impact; color: #42a9d8; font-size: 25px; -webkit-text-stroke: 1px white; margin-left: 165px; margin-top: -15px;">Kitsune² Remixeado por Kitsune² xd</p> 
       <div style="margin-left: 165px;">
       <audio id=musik controls>
@@ -461,7 +473,7 @@
         <p style="font-family: Oswald; color: #42a9d8; margin-left: 165px; font-size: 25px; -webkit-text-stroke: 1px white; margin-bottom: -37.5px;"><b>Esta canción no tiene letra!</b></p>
      </details>
      <img src="musik/DJ Spyroof/covers/feelthenrg.jpeg" alt="cover" width="150px" style="margin-top: 190px;">
-      <h1 style="font-family: Impact; color: gold; text-shadow: rgb(255, 217, 0) 0px 0px 20px, rgb(255, 217, 0) 0px 0px 40px, rgb(255, 217, 0) 0px 0px 88px; font-size: 25px; -webkit-text-stroke: 1px white; margin-left: 165px; margin-top: -155px;">Feel The Energy</h1> 
+      <h1 style="font-family: Impact; font-size: 25px; -webkit-text-stroke: 1px white; margin-left: 165px; margin-top: -155px;" class="secondplace">Feel The Energy</h1> 
       <p style="font-family: Impact; color: #42a9d8; font-size: 25px; -webkit-text-stroke: 1px white; margin-left: 165px; margin-top: -15px;">Colaboración con Corexa</p> 
       <div style="margin-left: 165px;">
       <audio id=musik controls>
@@ -818,6 +830,18 @@
         <summary><p style="font-family: Impact; color: #42a9d8; font-size: 25px; -webkit-text-stroke: 1px white; margin-left: 165px; margin-top: -15px;" class="begonemarker" title="Click para ver/ocultar">Letra</p> </summary>
         <p style="font-family: Oswald; color: #42a9d8; margin-left: 165px; font-size: 25px; -webkit-text-stroke: 1px white;"><b>I will set your body… <br>I will set your body free!!! <br>I will set your body free!!<br>I will set your body…<br> It's time to find some peace of mind <br>Something that is real <br>To know you're ready for this change <br>Will it ever be the same? <br>Will it ever be the same?? <br> Holding to all the things you know <br>Far away they seem <br>’Cause I will never let you go <br> I will set your body free! Whoa <br> I will set your body free!.. <br>I WILL SET YOUR BODY FREE <br> Got to free your mind <br>Take you somewhere new <br>Never feels the same <br>Leaving without you <br>This is our time <br>Time for me and you <br>Got to free your mind <br>Take you somewhere new <br>I will set your body…<br> I see you burning up inside <br>Too afraid to cry <br>But if you felt what I feel <br>Would you let this slide? <br>To see a world through child's eyes <br>Believe your destiny <br>Will your soul keep on running <br>Or are you ultimately free? <br>I will set your body free <br>I will set your body free! <br>I will set your body…<br>I will set your body free! <br> Got to free your mind <br> Take you somewhere new <br> Never feels the same <br> Leaving without you <br> This is our time <br> Time for me and you <br> Got to free your mind <br> Take you somewhere new</b></p>
      </details>
+     <img src="musik/Other artists/covers/hhc.jpg" alt="cover" width="150px">
+      <h1 style="font-family: Impact; color: #42a9d8; font-size: 25px; -webkit-text-stroke: 1px white; margin-left: 165px; margin-top: -127px;">Fuck You</h1> 
+      <p style="font-family: Impact; color: #42a9d8; font-size: 25px; -webkit-text-stroke: 1px white; margin-left: 165px; margin-top: -15px;">Simon C</p> 
+      <div style="margin-left: 165px;">
+      <audio id=musik controls>
+        <source src="musik/Other artists/Fuck You - Simon C.mp3">
+     </audio>
+     </div>
+      <details>
+        <summary><p style="font-family: Impact; color: #42a9d8; font-size: 25px; -webkit-text-stroke: 1px white; margin-left: 165px; margin-top: -15px;" class="begonemarker" title="Click para ver/ocultar">Letra</p> </summary>
+        <p style="font-family: Oswald; color: #42a9d8; margin-left: 165px; font-size: 25px; -webkit-text-stroke: 1px white;"><b>YEAH FUCK THEM!!1!</p>
+     </details>
      <img src="musik/Other artists/covers/look @ the heaven.jpeg" alt="cover" width="150px">
       <h1 style="font-family: Impact; color: #42a9d8; font-size: 25px; -webkit-text-stroke: 1px white; margin-left: 165px; margin-top: -155px;">Look @ The Heaven</h1> 
       <p style="font-family: Impact; color: #42a9d8; font-size: 25px; -webkit-text-stroke: 1px white; margin-left: 165px; margin-top: -15px;">Yoji Biomehanika</p> 
@@ -891,7 +915,7 @@
         <p style="font-family: Oswald; color: #42a9d8; margin-left: 165px; font-size: 25px; -webkit-text-stroke: 1px white;"><b>Don't stop! <br>Don't- Don't- stop, stop! <br>Don't stop! <br>Don't- Don't- stop, stop! <br>Don't stop! <br>Don't- Don't- stop, stop! <br>Gonna rock the sound tonight!! <br> I've been waiting for the weekend to come<br>I've been working so hard, I don't ever want to lose this feeling<br>Baby we've got tonight, and the rest of our lives,<br>and this party is getting started, gonna move tonight.<br>Why not, you should - listen to the music and dance right through the night<br>Why not, don't stop! - gonna rock the sound tonight.</b></p>
      </details>
      <img src="musik/Other artists/covers/hardcore madness.jpeg" alt="cover" width="150px">
-      <h1 style="font-family: Impact; color: #34EBC9; text-shadow: #34EBC9 0px 0px 20px, #34EBC9 0px 0px 40px, #34EBC9 0px 0px 88px; font-size: 25px; -webkit-text-stroke: 1px white; margin-left: 165px; margin-top: -158px;">До Рассвета</h1> 
+      <h1 style="font-family: Impact; font-size: 25px; -webkit-text-stroke: 1px white; margin-left: 165px; margin-top: -158px;" class="firstplace">До Рассвета</h1> 
       <p style="font-family: Impact; color: #42a9d8; font-size: 25px; -webkit-text-stroke: 1px white; margin-left: 165px; margin-top: -15px;">E-Phoria & McFLY</p> 
       <div style="margin-left: 165px;">
       <audio id=musik controls>
@@ -914,6 +938,13 @@
         <summary><p style="font-family: Impact; color: #42a9d8; font-size: 25px; -webkit-text-stroke: 1px white; margin-left: 165px; margin-top: -15px;" class="begonemarker" title="Click para ver/ocultar">Letra</p> </summary>
         <p style="font-family: Oswald; color: #42a9d8; margin-left: 165px; font-size: 25px; -webkit-text-stroke: 1px white;"><b>Гори, гори, азма! <br>Гори, гори, азма!  <br>Гори, гори, азма! <br>Гори, гори, азма!  <br>Обыни богатства! <br>Обыни богатства! <br>Обыни богатства! <br>Обыни богатства! <br>Гори, гори, азма! <br>Гори, гори, азма!  <br>Гори, гори, азма! <br>Гори, гори, азма!  <br>Обыни богатства! <br>Обыни богатства! <br>Обыни богатства! <br>Обыни богатства! <br>Take me to the party! <br>Гори, гори, азма! <br>Гори, гори, азма!  <br>Гори, гори, азма! <br>Гори, гори, азма! <br>Гори, гори, азма!  <br>Гори, гори, азма! <br>Обыни богатства! <br>Обыни богатства! <br>Обыни богатства!  <br>Обыни богатства!  <br>Гори, гори, азма! <br>Гори, гори, азма!  <br>Гори, гори, азма! <br>Гори, гори, азма! <br>Обыни богатства! <br>Обыни богатства! <br>Обыни богатства! <br>Я хочу найти тебя  <br>Где-то на своей планете  <br>Притянуть ко мне твой взгляд  <br>Пока над нами солнце светит  <br>Я хочу зажечь  <br>тебя силой своего огня  <br>И всю ночь вдыхать тебя, вдыхать тебя <br>Гори, гори, азма! <br>Гори, гори, азма!  <br>Гори, гори, азма!  <br>Гори, гори, азма! <br>Обыни богатства! <br>Обыни богатства! <br>Обыни богатства!  <br>Гори, гори, азма! <br>Гори, гори, азма!  <br>Гори, гори, азма!  <br>Гори, гори, азма! <br>Обыни богатства! <br>Обыни богатства! <br>Обыни богатства! <br>Take me to the party! <br>Гори, гори, азма! <br>Гори, гори, азма! <br>Гори, гори, азма!  <br>Гори, гори, азма!  <br>Гори, гори, азма!  <br>Обыни богатства! <br>Обыни богатства! <br>Обыни богатства!  <br>Гори, гори, азма! <br>Гори, гори, азма!  <br>Гори, гори, азма!  <br>Гори, гори, азма! <br>Обыни богатства! <br>Обыни богатства! <br>Обыни богатства!  <br>Take me to the party! <br>Обыни богатства! <br>Обыни богатства! <br>Обыни богатства! <br>Обыни богатства! </b></p>
      </details>
+     <h1 style="font-family: Impact; color: black; font-size: 35px; -webkit-text-stroke: 1px white; text-align: center;">Recomiendame una canción</h1>
+     <p style="font-family: Oswald; color: black; font-size: 25px; -webkit-text-stroke: 1px white; text-align: center;"><b>Nota de que no voy a escuchar nada fuera de mis géneros favoritos</b></p>
+     <form action="https://api.web3forms.com/submit" method="POST">
+       <input type="hidden" name="access_key" value="614d5895-8ea3-416b-a927-0d20705cdd4c">
+       <input type="text" name="rec" required placeholder="Artista - Canción" maxlength="150" style="font-family: Oswald; font-size: 35px;">
+       <button type="submit"; style="color: #42a9d8; font-family: Oswald; font-size: 35px; margin-left: 10px;">Enviar ^w^</button>
+     </form>
    </div>
    <img src="imgplus/REGRESA.png" alt="REGRESA" style="width: 200px; display: flex; margin-left: auto; margin-right: auto;">
     <img src="tssoretro.gif" alt="mis gustos" style="width: 50%; display: flex; margin-left: auto; margin-right: auto;">
